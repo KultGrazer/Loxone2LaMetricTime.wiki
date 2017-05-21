@@ -1,1 +1,0 @@
-![](https://www.loxforum.com/filedata/fetch?id=99402&d=1495388253)
